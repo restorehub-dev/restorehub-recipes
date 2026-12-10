@@ -1,0 +1,7 @@
+{
+  "name": "restorehub-recipes",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test scripts/ && node scripts/validate.mjs" },
+  "license": "MIT"
+}

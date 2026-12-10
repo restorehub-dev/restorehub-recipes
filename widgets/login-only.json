@@ -1,0 +1,1 @@
+{ "isEnabled": true, "allowedOrigins": ["https://example.com"], "buttonText": "Login with Discord", "buttonColor": "#5865F2", "buttonTextColor": "#FFFFFF", "buttonStyle": "inline", "buttonPosition": "inline", "showBranding": true, "autoPullEnabled": false, "scopeAccessTokenShare": false }

@@ -1,0 +1,1 @@
+{ "vpnBlockEnabled": true, "altDetectEnabled": true, "captchaType": "TURNSTILE", "minAccountAgeDays": 7, "blockTor": true, "blockScammers": true }

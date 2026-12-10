@@ -1,0 +1,6 @@
+[
+  { "type": "ASN", "value": "AS14061", "action": "BLOCK", "note": "DigitalOcean (hosting)" },
+  { "type": "ASN", "value": "AS16509", "action": "BLOCK", "note": "Amazon AWS (hosting)" },
+  { "type": "ASN", "value": "AS24940", "action": "BLOCK", "note": "Hetzner (hosting)" },
+  { "type": "ASN", "value": "AS16276", "action": "BLOCK", "note": "OVH (hosting)" }
+]

@@ -1,0 +1,1 @@
+{ "vpnBlockEnabled": true, "altDetectEnabled": true, "firewallEnabled": true, "antiNukeEnabled": true, "antiRaidEnabled": true, "captchaType": "TURNSTILE", "minAccountAgeDays": 30, "blockTor": true, "blockDatacenters": true, "blockWireless": false, "blockScammers": true }
